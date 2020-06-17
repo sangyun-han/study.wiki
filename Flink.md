@@ -22,7 +22,7 @@ ETL 처리는 데이터를 DB에서 추출하고 유효성 검사, 정규화, �
 ### Stateful 스트림 처리
 
 무한 이벤트 스트림을 처리하는 애플리케이션 설계 패턴.
-
+![](https://mapr.com/ebooks/intro-to-apache-flink/images/itaf_0501.png)
 
 스트림에서 데이터를 읽어 와서 상태를 업데이트하는 방식.
 
@@ -40,8 +40,7 @@ ETL 처리는 데이터를 DB에서 추출하고 유효성 검사, 정규화, �
 요즘은 실시간성이 중요하다. 따라서 주기적인 배치 처리가 아닌 스트리밍 분석 방식은 지속적으로 이벤트 스트림을 가져와 짧은 지연 시간으로 최신 이벤트를 처리하여 결과에 반영한다.
 
 ## 람다 아키텍처
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/acc18374-0d99-4f69-8c88-3d377479f5e4/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/acc18374-0d99-4f69-8c88-3d377479f5e4/Untitled.png)
+![](https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Fcfile%2Ftistory%2F247BBC4B58CFFEB216)
 
 배치로 동작하든 실시간으로 동작하든~
 
