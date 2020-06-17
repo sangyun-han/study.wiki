@@ -23,7 +23,6 @@ ETL 처리는 데이터를 DB에서 추출하고 유효성 검사, 정규화, �
 
 무한 이벤트 스트림을 처리하는 애플리케이션 설계 패턴.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2d7de2e6-c301-412f-834c-f37045f890cc/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2d7de2e6-c301-412f-834c-f37045f890cc/Untitled.png)
 
 스트림에서 데이터를 읽어 와서 상태를 업데이트하는 방식.
 
