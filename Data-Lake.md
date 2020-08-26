@@ -28,3 +28,4 @@ GIGO(Garbage In Garbage Out)
 - 미래 지향적인 데이터 저장소
 - 원형 데이터과 목적에 맞는 다양한 모델링
 
+
